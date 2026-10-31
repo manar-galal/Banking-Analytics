@@ -113,20 +113,20 @@ Developed as a data analytics project focusing on data preparation, data modelin
 
 Dashboard Screenshots:
 
-#Home Page
+Home Page
 ![Home Page](Images/Home.png)
 
-#Overview
+Overview
 ![Overview](Images/Overview.png)
 
-#Customers
+Customers
 ![Customers](Images/Customers.png)
 
-#Transactions
+Transactions
 ![Transactions](Images/Transactions.png)
 
-#Loans
+Loans
 ![Loans](Images/Loans.png)
 
-#Supported Calls
+Supported Calls
 ![Supported Calls](Images/SupportedCalls.png)
