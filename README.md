@@ -70,7 +70,8 @@ Conditional formatting with dynamic indicators:
 🔴 Red downward arrows for KPI decreases.
 Interactive charts and cross-filtering.
 Consistent UI design across all dashboard pages.
-💡 Business Recommendations
+
+💡 Business Recommendations:
 
 Based on the dashboard analysis, the following recommendations can support banking business performance:
 
@@ -112,3 +113,20 @@ Developed as a data analytics project focusing on data preparation, data modelin
 
 ###Dashboard Screenshots:
 
+#Home Page
+![Home Page](images/Home.png)
+
+#Overview
+![Overview](images/Overview.png)
+
+#Customers
+![Customers](images/Customers.png)
+
+#Transactions
+![Transactions](images/Transactions.png)
+
+#Loans
+![Loans](images/Loans.png)
+
+#Supported Calls
+![Supported Calls](images/SupportedCalls.png)
