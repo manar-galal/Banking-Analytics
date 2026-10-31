@@ -1,6 +1,7 @@
 # Banking Analytics
 
 🏦 Banking Analytics Dashboard | Power BI
+
 📌 Project Overview
 
 This project presents an interactive Banking Analytics Dashboard built using Microsoft Power BI to analyze banking operations, customer behavior, transactions, loans, and customer support activities.
