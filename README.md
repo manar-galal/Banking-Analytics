@@ -111,22 +111,22 @@ Developed as a data analytics project focusing on data preparation, data modelin
 ⭐ If you find this project interesting, feel free to explore it and share your feedback!
 
 
-###Dashboard Screenshots:
+Dashboard Screenshots:
 
 #Home Page
-![Home Page](images/Home.png)
+![Home Page](Images/Home.png)
 
 #Overview
-![Overview](images/Overview.png)
+![Overview](Images/Overview.png)
 
 #Customers
-![Customers](images/Customers.png)
+![Customers](Images/Customers.png)
 
 #Transactions
-![Transactions](images/Transactions.png)
+![Transactions](Images/Transactions.png)
 
 #Loans
-![Loans](images/Loans.png)
+![Loans](Images/Loans.png)
 
 #Supported Calls
-![Supported Calls](images/SupportedCalls.png)
+![Supported Calls](Images/SupportedCalls.png)
