@@ -100,33 +100,25 @@ Project documentation.
 
 The dashboard includes six interactive pages designed to provide a comprehensive overview of banking operations.
 
-Explore the dashboard through the attached video demonstration and screenshots.
-
-👩‍💻 Author
-
-Banking Analytics | Power BI Project
-
-Developed as a data analytics project focusing on data preparation, data modeling, DAX development, and interactive dashboard design.
-
 ⭐ If you find this project interesting, feel free to explore it and share your feedback!
 
 
-Dashboard Screenshots:
+## Dashboard Screenshots:
 
-Home Page
+### Home Page
 ![Home Page](Images/Home.png)
 
-Overview
+### Overview
 ![Overview](Images/Overview.png)
 
-Customers
+### Customers
 ![Customers](Images/Customers.png)
 
-Transactions
+### Transactions
 ![Transactions](Images/Transactions.png)
 
-Loans
+### Loans
 ![Loans](Images/Loans.png)
 
-Supported Calls
+### Supported Calls
 ![Supported Calls](Images/SupportedCalls.png)
